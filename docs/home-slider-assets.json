@@ -1,0 +1,21 @@
+{
+  "generator": "image_gen built-in tool",
+  "purpose": "Three additional homepage carousel images; the four existing hero images are preserved.",
+  "assets": [
+    {
+      "id": "digital-studio",
+      "path": "public/assets/images/hero/digital-studio.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: full-width background photograph for a premium digital consulting website hero carousel. Create ONE wide 16:9 editorial photograph of a contemporary digital design studio: a thoughtfully composed desk with a large monitor displaying an abstract web layout, a laptop, a closed sketchbook and material swatches, glass architecture in the background. Natural late afternoon side light, deep charcoal, restrained cool blue tones and subtle warm light. Authentic materials, elegant but believable working environment. Wide cinematic photography, not an illustration or a mockup. Keep the central middle area visually quiet with darker midtones for white website text overlaid later; strongest details toward the side edges. No people, no logos, no readable words, no watermark, no futuristic holograms. Landscape high resolution."
+    },
+    {
+      "id": "web-development",
+      "path": "public/assets/images/hero/web-development.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: full-width background photograph for a premium digital consulting website hero carousel. Create ONE wide 16:9 editorial photograph of software development in a contemporary workspace: close view of a developer's hands typing naturally on a laptop at a refined dark desk, monitor in the background with softly defocused code and abstract interface shapes. The person is only partially visible at one side, no face, authentic hand anatomy and keyboard. Beautiful blue hour window light mixed with a warm task lamp, rich deep navy and charcoal tones, natural photographic texture, shallow depth of field. Keep the center visually calm and dark enough for a website headline overlaid later. No logos, no legible text, no watermark, no glowing fantasy interfaces. Landscape high resolution."
+    },
+    {
+      "id": "connected-architecture",
+      "path": "public/assets/images/hero/connected-architecture.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: full-width background photograph for a premium digital consulting website hero carousel. Create ONE wide 16:9 architectural editorial photograph from inside an elegant modern office overlooking a contemporary city at blue hour, floor to ceiling windows, sculptural desk edge and carefully placed laptop silhouetted to the right, warm interior lights reflected subtly in dark glass, calm deep blue city skyline, strong clean geometry. Sophisticated contemporary photography with real-world materials, no people, no prominent landmark, no logos, no legible text, no watermark. Leave the middle of the composition visually quiet with dark midtones for white website headline text to be overlaid later. This is a believable photograph, no cyberpunk, no holograms. Landscape high resolution."
+    }
+  ]
+}
