@@ -1,5 +1,12 @@
 export const o7PortfolioProjects = [
   {
+    id: "cervantes-bienes-raices",
+    title: "Cervantes Bienes Raíces",
+    url: "https://www.cervantesbienesraices.com/",
+    category: "realEstate",
+    previewImage: "/assets/images/portfolio/cervantes-bienes-raices-about.webp",
+  },
+  {
     id: "lc-inmobiliaria",
     title: "LC Inmobiliaria",
     url: "https://lcinmobiliaria.com.mx/",
@@ -436,7 +443,7 @@ export const o7PortfolioProjects = [
     id: "kallista-cafe",
     title: "KALLISTA Café",
     url: "https://www.kallistacafe.com/",
-    category: "hospitality",
+    category: "cafes",
     previewImage: "/assets/images/portfolio/kallista-cafe.webp",
   },
   {

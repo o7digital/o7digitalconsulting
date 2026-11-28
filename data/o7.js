@@ -516,6 +516,7 @@ export const o7PortfolioCopy = {
   },
   categories: {
     hospitality: "Hôtellerie",
+    cafes: "Cafés",
     realEstate: "Immobilier",
     legal: "Cabinet d'avocats",
     ecommerce: "E-commerce",
