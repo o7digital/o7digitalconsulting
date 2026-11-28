@@ -1,5 +1,26 @@
 export const o7PortfolioProjects = [
   {
+    id: "lc-inmobiliaria",
+    title: "LC Inmobiliaria",
+    url: "https://lcinmobiliaria.com.mx/",
+    category: "realEstate",
+    previewImage: "/assets/images/portfolio/lc-inmobiliaria.webp",
+  },
+  {
+    id: "eon-nova-studios",
+    title: "EON NOVA Studios",
+    url: "https://www.eonovastudios.com/",
+    category: "studio",
+    previewImage: "/assets/images/portfolio/eon-nova-studios.webp",
+  },
+  {
+    id: "business-suites-sg",
+    title: "Business Suites SG",
+    url: "https://www.businesssuitessg.com/",
+    category: "hospitality",
+    previewImage: "/assets/images/portfolio/business-suites-sg.webp",
+  },
+  {
     id: "artimex-bakery",
     title: "Artimex Bakery",
     url: "https://www.artimexbakery.com/",
@@ -232,7 +253,7 @@ export const o7PortfolioProjects = [
   {
     id: "etapel",
     title: "Etapel",
-    url: "https://etapelv1-2.vercel.app/",
+    url: "https://www.etapel.com/",
     category: "corporate",
     previewImage: "/assets/images/portfolio/etapel.webp",
   },
@@ -246,7 +267,7 @@ export const o7PortfolioProjects = [
   {
     id: "nathalie-pena-comas",
     title: "Nathalie Peña-Comas",
-    url: "https://nathalie-pena-comas.vercel.app/es/",
+    url: "https://www.nathaliepenacomas.net/",
     category: "artsCulture",
     previewImage: "/assets/images/portfolio/nathalie-pena-comas.webp",
   },
