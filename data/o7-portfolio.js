@@ -1,5 +1,12 @@
 export const o7PortfolioProjects = [
   {
+    id: "my-light-art-gallery",
+    title: "My Light Art Gallery",
+    url: "https://www.mylightartgallery.com/",
+    category: "artsCulture",
+    previewImage: "/assets/images/portfolio/my-light-art-gallery.webp",
+  },
+  {
     id: "psicoterapia-del-valle",
     title: "Psicoterapia del Valle",
     url: "https://psico-peach.vercel.app/",
@@ -207,13 +214,6 @@ export const o7PortfolioProjects = [
       "Curated beachfront villa Mexico Zihuatanejo",
       "Boutique beach villa Zihuatanejo",
     ],
-  },
-  {
-    id: "my-light-art-gallery",
-    title: "My Light Art Gallery",
-    url: "https://www.mylightartgallery.com/",
-    category: "studio",
-    previewImage: "/assets/images/portfolio/my-light-art-gallery.webp",
   },
   {
     id: "gescom",
