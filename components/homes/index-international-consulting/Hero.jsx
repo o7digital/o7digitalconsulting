@@ -9,6 +9,9 @@ const NEW_PHOTOS = [
   "/assets/images/hero/connected-architecture.webp",
 ];
 
+// Keep the original slides available while hiding positions 1 and 3.
+const HIDDEN_SLIDES = new Set([0, 2]);
+
 const SLIDES = [
   "/assets/images/hero/hero-1.webp",
   NEW_PHOTOS[0],
@@ -17,7 +20,7 @@ const SLIDES = [
   "/assets/images/hero/hero-3.webp",
   NEW_PHOTOS[2],
   "/assets/images/hero/hero-4.webp",
-];
+].filter((_, slideIndex) => !HIDDEN_SLIDES.has(slideIndex));
 
 const INTERVAL_MS = 5000; // 5s entre slides
 
@@ -71,7 +74,7 @@ const DEFAULT_FR_SLIDES = [
     ctaLabel: "Parler de mon projet",
     ctaHref: "/contact#contact-form",
   },
-];
+].filter((_, slideIndex) => !HIDDEN_SLIDES.has(slideIndex));
 
 const NAV_LABELS = {
   fr: { carousel: "À la une", previous: "Photo précédente", next: "Photo suivante", goTo: "Afficher la photo", pause: "Mettre le défilement en pause", play: "Reprendre le défilement", manual: "Défilement manuel", slide: "diapositive" },
