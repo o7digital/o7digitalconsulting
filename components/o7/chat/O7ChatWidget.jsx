@@ -138,7 +138,6 @@ export default function O7ChatWidget({ siteCode = "o7digital" }) {
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [isInactive, setIsInactive] = useState(false);
   const [hasConsent, setHasConsent] = useState(false);
   const [consentAcceptedAt, setConsentAcceptedAt] = useState("");
   const [leadForm, setLeadForm] = useState(null);
@@ -172,22 +171,6 @@ export default function O7ChatWidget({ siteCode = "o7digital" }) {
       accepted ? window.localStorage.getItem(consentDateKey) || "" : ""
     );
   }, [consentVersion, siteCode]);
-
-  useEffect(() => {
-    let timer;
-    const markActive = () => {
-      setIsInactive(false);
-      clearTimeout(timer);
-      timer = setTimeout(() => setIsInactive(true), 45000);
-    };
-    const events = ["pointerdown", "keydown", "scroll", "touchstart"];
-    events.forEach((eventName) => window.addEventListener(eventName, markActive, { passive: true }));
-    markActive();
-    return () => {
-      clearTimeout(timer);
-      events.forEach((eventName) => window.removeEventListener(eventName, markActive));
-    };
-  }, []);
 
   const handleSend = async () => {
     const message = input.trim();
@@ -311,11 +294,11 @@ export default function O7ChatWidget({ siteCode = "o7digital" }) {
   return (
     <div className="o7-chat">
       {isOpen && (
-        <section className="o7-chat-panel" aria-label={copy.title}>
+        <section id="o7-chat-panel" className="o7-chat-panel" aria-label={copy.title}>
           <header className="o7-chat-header">
             <div>
               <p className="o7-chat-title">{copy.title}</p>
-              <p className={`o7-chat-status ${isInactive ? "inactive" : ""}`}><i aria-hidden="true" />{copy.status}</p>
+              <p className="o7-chat-status"><i aria-hidden="true" />{copy.status}</p>
             </div>
             <button type="button" className="o7-chat-close" onClick={() => setIsOpen(false)} aria-label={copy.close}>
               x
@@ -417,8 +400,17 @@ export default function O7ChatWidget({ siteCode = "o7digital" }) {
             {copy.teaser}
           </button>
         )}
-        <button type="button" className="o7-chat-toggle" onClick={() => setIsOpen((value) => !value)} aria-label={isOpen ? copy.close : copy.open}>
+        <button
+          type="button"
+          className="o7-chat-toggle"
+          onClick={() => setIsOpen((value) => !value)}
+          aria-label={isOpen ? copy.close : `${copy.open} — ${copy.status}`}
+          aria-expanded={isOpen}
+          aria-controls="o7-chat-panel"
+          title={copy.status}
+        >
           {isOpen ? "x" : "IA"}
+          <span className="o7-chat-online-dot" aria-hidden="true" />
         </button>
       </div>
 
@@ -476,10 +468,6 @@ export default function O7ChatWidget({ siteCode = "o7digital" }) {
           background: #22c55e;
           box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.14), 0 0 14px rgba(34, 197, 94, 0.8);
           transition: 0.25s ease;
-        }
-        .o7-chat-status.inactive i {
-          background: #f59e0b;
-          box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.14), 0 0 14px rgba(245, 158, 11, 0.75);
         }
         .o7-chat-close,
         .o7-chat-toggle,
@@ -640,12 +628,26 @@ export default function O7ChatWidget({ siteCode = "o7digital" }) {
           text-align: left;
         }
         .o7-chat-toggle {
+          position: relative;
           display: block;
           width: 62px;
           height: 62px;
           margin-left: auto;
           border-radius: 50%;
+          overflow: visible;
           box-shadow: 0 28px 48px -20px rgba(0, 0, 0, 0.72), 0 18px 48px rgba(232, 95, 79, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+        }
+        .o7-chat-online-dot {
+          position: absolute;
+          right: 0;
+          bottom: 2px;
+          width: 16px;
+          height: 16px;
+          border: 2px solid #0b0f17;
+          border-radius: 50%;
+          background: #22c55e;
+          box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.18);
+          pointer-events: none;
         }
         @keyframes o7-chat-float {
           0%, 100% { transform: perspective(1200px) translateY(-8px) rotateX(0.4deg) rotateY(-0.4deg); }
