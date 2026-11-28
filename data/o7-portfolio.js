@@ -1,5 +1,12 @@
 export const o7PortfolioProjects = [
   {
+    id: "psicoterapia-del-valle",
+    title: "Psicoterapia del Valle",
+    url: "https://psico-peach.vercel.app/",
+    category: "healthWellness",
+    previewImage: "/assets/images/portfolio/psicoterapia-del-valle.webp",
+  },
+  {
     id: "cervantes-bienes-raices",
     title: "Cervantes Bienes Raíces",
     url: "https://www.cervantesbienesraices.com/",
