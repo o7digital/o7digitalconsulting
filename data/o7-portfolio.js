@@ -18,7 +18,7 @@ export const o7PortfolioProjects = [
     title: "Cervantes Bienes Raíces",
     url: "https://www.cervantesbienesraices.com/",
     category: "realEstate",
-    previewImage: "/assets/images/portfolio/cervantes-bienes-raices-about.webp",
+    previewImage: "/assets/images/portfolio/cervantes-bienes-raices-home-2026.webp",
   },
   {
     id: "lc-inmobiliaria",
@@ -339,7 +339,7 @@ export const o7PortfolioProjects = [
     title: "Cusiflores",
     url: "https://www.cusiflores.com/",
     category: "ecommerce",
-    previewImage: "/assets/images/portfolio/cusiflores.webp",
+    previewImage: "/assets/images/portfolio/cusiflores-home-2026.webp",
   },
   {
     id: "cenote-maravilla",
