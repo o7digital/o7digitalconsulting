@@ -6,6 +6,7 @@ import "./custom-styles.css";
 import { Inter } from "next/font/google";
 import Script from "next/script";
 import ClientLayout from "./ClientLayout";
+import { homeSeo } from "@/data/home-seo";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -18,10 +19,10 @@ const inter = Inter({
 export const metadata = {
   metadataBase: new URL('https://www.o7digital.com'),
   title: {
-    default: 'O7 Digital Consulting | CTO as a Service & SEO Technique International',
+    default: `${homeSeo.fr.title} | O7 Digital Consulting`,
     template: '%s | O7 Digital Consulting'
   },
-  description: 'CTO as a Service international - Europe, Amérique du Nord et Latam. Direction digitale externalisée, SEO technique international, architecture web haute performance pour entreprises en Europe, USA, Canada, Mexique et Amérique Latine.',
+  description: homeSeo.fr.description,
   authors: [{ name: 'O7 Digital Consulting' }],
   creator: 'O7 Digital Consulting',
   publisher: 'O7 Digital Consulting',
@@ -43,8 +44,8 @@ export const metadata = {
     alternateLocale: ['en_US', 'es_ES', 'de_DE', 'it_IT'],
     url: 'https://www.o7digital.com',
     siteName: 'O7 Digital Consulting',
-    title: 'O7 Digital Consulting | Agence de consulting digital, CTO & développement web',
-    description: 'O7 Digital Consulting est une agence de consulting digital spécialisée en stratégie digitale, CTO as a Service, développement web moderne, design graphique, motion design, SEO et performance digitale.',
+    title: homeSeo.fr.title,
+    description: homeSeo.fr.description,
     images: [
       {
         url: '/images/o7digital-social-card.jpg',
@@ -56,8 +57,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'O7 Digital Consulting | Agence de consulting digital, CTO & développement web',
-    description: 'O7 Digital Consulting est une agence de consulting digital spécialisée en stratégie digitale, CTO as a Service, développement web moderne, design graphique, motion design, SEO et performance digitale.',
+    title: homeSeo.fr.title,
+    description: homeSeo.fr.description,
     images: ['/images/o7digital-social-card.jpg'],
   },
   robots: {

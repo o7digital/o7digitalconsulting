@@ -2,6 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import React, { useEffect, useRef, useState } from "react";
+import { homeSeo } from "@/data/home-seo";
 
 const NEW_PHOTOS = [
   "/assets/images/hero/digital-studio.webp",
@@ -33,7 +34,7 @@ const DEFAULT_FR_SLIDES = [
     ctaHref: "/contact#contact-form",
   },
   {
-    title: "Des expériences digitales à votre image",
+    title: homeSeo.fr.heading,
     subtitle:
       "Design, développement et identité digitale : nous donnons vie à des sites qui reflètent votre marque et vos ambitions.",
     ctaLabel: "Découvrir nos réalisations",

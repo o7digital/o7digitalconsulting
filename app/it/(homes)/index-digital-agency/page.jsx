@@ -1,5 +1,6 @@
 import React from "react";
-import Script from "next/script";
+import HomeStructuredData from "@/components/o7/seo/HomeStructuredData";
+import { homeSeo } from "@/data/home-seo";
 import Footer2 from "@/components/footers/Footer2";
 import Header2 from "@/components/headers/Header2";
 import Hero from "@/components/homes/index-international-consulting/Hero";
@@ -13,9 +14,8 @@ import {
 } from "@/data/o7.it";
 
 export const metadata = {
-  title: "CTO as a Service e SEO tecnica",
-  description:
-    "O7 Digital aiuta le aziende a migliorare performance web, SEO tecnica e architettura digitale con servizi di CTO esterno e consulenza.",
+  title: homeSeo.it.title,
+  description: homeSeo.it.description,
   alternates: {
     canonical: 'https://www.o7digital.com/it/index-digital-agency',
     languages: {
@@ -26,7 +26,18 @@ export const metadata = {
       'it': 'https://www.o7digital.com/it/index-digital-agency',
     },
   },
+  twitter: {
+    card: "summary_large_image",
+    title: homeSeo.it.title,
+    description: homeSeo.it.description,
+    images: ["/images/o7digital-social-card.jpg"],
+  },
   openGraph: {
+    type: "website",
+    url: `https://www.o7digital.com${homeSeo.it.path}`,
+    title: homeSeo.it.title,
+    description: homeSeo.it.description,
+    images: ["/images/o7digital-social-card.jpg"],
     locale: 'it_IT',
     alternateLocale: ['fr_FR', 'en_US', 'es_ES', 'de_DE'],
   },
@@ -43,216 +54,10 @@ export default function HomeIt() {
         <div className="rainbow-gradient-circle" />
         <div className="rainbow-gradient-circle theme-pink" />
       </div>
-      <Script id="ld-organization-it" type="application/ld+json" strategy="afterInteractive">
-        {`
-          {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "@id": "https://www.o7digital.com/it/#organization",
-            "name": "O7 Digital Consulting",
-            "alternateName": "O7 Digital",
-            "url": "https://www.o7digital.com/it",
-            "logo": "https://www.o7digital.com/assets/images/logo/logo.png",
-            "sameAs": [
-              "https://www.linkedin.com/company/o7-digital-consulting"
-            ],
-            "description": "Servizi CTO esternalizzati e trasformazione digitale per aziende in Italia, Europa, USA e Canada. SEO tecnico internazionale, architettura web ad alte prestazioni, consulenza digitale B2B e consulenza IT strategica.",
-            "areaServed": [
-              { "@type": "City", "name": "Milano", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Roma", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Torino", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Bologna", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Firenze", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Napoli", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Venezia", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Verona", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Padova", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Modena", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Genova", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Palermo", "containedIn": { "@type": "Country", "name": "Italia" } },
-              { "@type": "City", "name": "Z\u00fcrich", "containedIn": { "@type": "Country", "name": "Svizzera" } },
-              { "@type": "City", "name": "Ginevra", "containedIn": { "@type": "Country", "name": "Svizzera" } },
-              { "@type": "City", "name": "Lugano", "containedIn": { "@type": "Country", "name": "Svizzera" } }
-            ],
-            "founder": {
-              "@type": "Person",
-              "name": "Olivier Steineur"
-            },
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "Servizi digitali",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "CTO as a Service Italia | Leadership digitale esternalizzata",
-                    "description": "CTO as a Service per aziende in Italia e Svizzera, direzione tecnologica esternalizzata."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Sviluppo web React e Next.js Italia",
-                    "description": "Sviluppo web su misura con React e Next.js per aziende in Italia e Svizzera."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Consulenza DevOps e cloud Italia",
-                    "description": "Consulenza cloud e DevOps per infrastrutture scalabili e affidabili."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "SEO tecnico internazionale",
-                    "description": "SEO tecnico avanzato, performance web e dati strutturati per siti internazionali."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "CMS headless per aziende",
-                    "description": "CMS headless e architetture API per la gestione dei contenuti in azienda."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Consulenza IT strategica",
-                    "description": "Consulenza IT e trasformazione digitale per aziende B2B."
-                  }
-                }
-              ]
-            }
-          }
-        `}
-      </Script>
-      <Script id="ld-professionalservice-it" type="application/ld+json" strategy="afterInteractive">
-        {`
-          {
-            "@context": "https://schema.org",
-            "@type": "ProfessionalService",
-            "@id": "https://www.o7digital.com/it/#professionalservice",
-            "name": "O7 Digital Consulting",
-            "image": "https://www.o7digital.com/assets/images/logo/logo.png",
-            "url": "https://www.o7digital.com/it",
-            "priceRange": "€€€",
-            "address": [
-              {
-                "@type": "PostalAddress",
-                "streetAddress": "Paris",
-                "addressLocality": "Paris",
-                "addressRegion": "Île-de-France",
-                "postalCode": "75000",
-                "addressCountry": "FR"
-              },
-              {
-                "@type": "PostalAddress",
-                "streetAddress": "Montréal",
-                "addressLocality": "Montréal",
-                "addressRegion": "QC",
-                "addressCountry": "CA"
-              }
-            ],
-            "geo": [
-              {
-                "@type": "GeoCoordinates",
-                "latitude": 48.8566,
-                "longitude": 2.3522
-              },
-              {
-                "@type": "GeoCoordinates",
-                "latitude": 45.5017,
-                "longitude": -73.5673
-              }
-            ],
-            "openingHoursSpecification": {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday"
-              ],
-              "opens": "09:00",
-              "closes": "18:00"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/company/o7-digital-consulting"
-            ]
-          }
-        `}
-      </Script>
-      <Script id="ld-website-it" type="application/ld+json" strategy="afterInteractive">
-        {`
-          {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": "https://www.o7digital.com/it/#website",
-            "url": "https://www.o7digital.com/it",
-            "name": "O7 Digital Consulting",
-            "inLanguage": "it-IT",
-            "publisher": {
-              "@id": "https://www.o7digital.com/it/#organization"
-            }
-          }
-        `}
-      </Script>
-      <Script id="ld-webpage-it" type="application/ld+json" strategy="afterInteractive">
-        {`
-          {
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "@id": "https://www.o7digital.com/it/index-digital-agency#webpage",
-            "url": "https://www.o7digital.com/it/index-digital-agency",
-            "name": "Agenzia digitale Italia | Consulenza IT Milano Roma Torino Bologna Firenze | CTO as a Service",
-            "description": "Agenzia digitale internazionale e consulenza IT per aziende in Italia, Svizzera ed Europa. CTO as a Service, sviluppo web su misura, consulenza cloud, DevOps consulting, SEO tecnica e integrazione AI per trasformazione digitale. IT consulting Milano, Roma, Torino, Bologna, Firenze, Venezia.",
-            "inLanguage": "it-IT",
-            "isPartOf": {
-              "@id": "https://www.o7digital.com/it/#website"
-            },
-            "about": {
-              "@id": "https://www.o7digital.com/it/#organization"
-            },
-            "breadcrumb": {
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "Home",
-                  "item": "https://www.o7digital.com/it/index-digital-agency"
-                }
-              ]
-            },
-            "potentialAction": {
-              "@type": "SearchAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://www.o7digital.com/it/search?q={search_term_string}"
-              },
-              "query-input": "required name=search_term_string"
-            }
-          }
-        `}
-      </Script>
+      <HomeStructuredData locale="it" />
       <Hero
-        title={
-          <>
-            Vi accompagniamo <br />
-            nella vostra crescita e sviluppo
-          </>
-        }
-        description="Go-to-market, marketing digitale e servizi IT & Cloud (gestione IT, cybersecurity, consulenza):"
+        title={homeSeo.it.heading}
+        description={homeSeo.it.description}
         ctaLabel="Parlare con un esperto →"
         ctaHref="/it/contact"
       />

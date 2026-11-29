@@ -7,10 +7,11 @@ import { menuItemsIt } from "@/data/menu-it";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React from "react";
+import { getLocale } from "@/utlis/locale";
 
 export default function Nav({ items }) {
   const pathname = usePathname();
-  const locale = pathname.split("/")[1];
+  const locale = getLocale(pathname);
 
   const resolvedItems =
     items ||

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { getLocale } from "@/utlis/locale";
 
 const COPY = {
   fr: {
@@ -126,14 +127,9 @@ const COPY = {
   },
 };
 
-function getLanguage(pathname) {
-  const firstSegment = pathname?.split("/").filter(Boolean)[0];
-  return ["en", "es", "de", "it"].includes(firstSegment) ? firstSegment : "fr";
-}
-
 export default function O7ChatWidget({ siteCode = "o7digital" }) {
   const pathname = usePathname();
-  const language = getLanguage(pathname);
+  const language = getLocale(pathname);
   const copy = COPY[language];
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState("");

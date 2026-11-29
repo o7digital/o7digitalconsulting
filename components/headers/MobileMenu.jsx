@@ -9,12 +9,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React, { useEffect, useRef } from "react";
+import { getLocale, getLocaleHref } from "@/utlis/locale";
 
 export default function MobileMenu() {
   const pathname = usePathname();
-  const locale = pathname.split("/")[1];
-  const localePrefix =
-    pathname?.match(/^\/(en|es|de|it)(?=\/|$)/)?.[0] || "";
+  const locale = getLocale(pathname);
+  const localePrefix = locale === "fr" ? "" : `/${locale}`;
   const resolvedItems =
     locale === "en"
       ? menuItemsEn
@@ -86,13 +86,7 @@ export default function MobileMenu() {
     };
   }, []);
 
-  const buildLocaleHref = (nextLocale) => {
-    const current = pathname || "";
-    const stripped = current.replace(/^\/(en|es|de|it)(?=\/|$)/, "");
-    if (nextLocale === "fr") return stripped || "/";
-    const base = stripped.startsWith("/") ? stripped : `/${stripped}`;
-    return `/${nextLocale}${base === "/" ? "" : base}`;
-  };
+  const buildLocaleHref = (nextLocale) => getLocaleHref(pathname, nextLocale);
 
   const isActiveParent = (menu) => {
     var isActive = false;

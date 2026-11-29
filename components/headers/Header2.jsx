@@ -6,22 +6,16 @@ import Link from "next/link";
 import ModeSwitcher from "../common/ModeSwitcher";
 import { openMenu } from "@/utlis/toggleMenu";
 import { usePathname } from "next/navigation";
+import { getLocale, getLocaleHref } from "@/utlis/locale";
 
 export default function Header2({
   parentClass = "rainbow-header header-default header-left-align header-not-transparent header-sticky",
   btnClass = "btn-default btn-small round",
 }) {
   const pathname = usePathname();
-  const localePrefix =
-    pathname?.match(/^\/(en|es|de|it)(?=\/|$)/)?.[0] || "";
-
-  const buildLocaleHref = (locale) => {
-    const current = pathname || "";
-    const stripped = current.replace(/^\/(en|es|de|it)(?=\/|$)/, "");
-    if (locale === "fr") return stripped || "/";
-    const base = stripped.startsWith("/") ? stripped : `/${stripped}`;
-    return `/${locale}${base === "/" ? "" : base}`;
-  };
+  const locale = getLocale(pathname);
+  const localePrefix = locale === "fr" ? "" : `/${locale}`;
+  const buildLocaleHref = (nextLocale) => getLocaleHref(pathname, nextLocale);
 
   // Force un header non transparent même si une page passe "header-transparent"
   const computedParentClass = (parentClass || "")

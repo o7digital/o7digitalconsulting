@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import BackToTop from "@/components/common/BackToTop";
 import MobileMenu from "@/components/headers/MobileMenu";
 import { closeMenu } from "@/utlis/toggleMenu";
+import { getLocale } from "@/utlis/locale";
 
 const O7ChatWidget = dynamic(
   () => import("@/components/o7/chat/O7ChatWidget"),
@@ -24,11 +25,7 @@ export default function ClientLayout({ children }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    const locale = pathname.split("/")[1];
-    const supportedLocales = ["en", "es", "de", "it"];
-    document.documentElement.lang = supportedLocales.includes(locale)
-      ? locale
-      : "fr";
+    document.documentElement.lang = getLocale(pathname);
   }, [pathname]);
 
   useEffect(() => {

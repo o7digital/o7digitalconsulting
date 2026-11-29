@@ -1,10 +1,16 @@
 import Link from "next/link";
-import Script from "next/script";
 import Header2 from "@/components/headers/Header2";
 import Footer2 from "@/components/footers/Footer2";
 import { seoCaseStudies } from "@/data/seoPages";
+import { seoLandingCopy } from "@/data/seo-landing-copy";
+import { getHomeHref } from "@/utlis/locale";
+import JsonLd from "./JsonLd";
 
-export default function SeoLandingPage({ page, relatedTitle = "Services associes" }) {
+export default function SeoLandingPage({ page, relatedTitle }) {
+  const locale = page.locale || "fr";
+  const copy = seoLandingCopy[locale];
+  const prefix = locale === "fr" ? "" : `/${locale}`;
+  const studies = seoCaseStudies.map((study, index) => ({ ...study, ...copy.studies?.[index] }));
   const faqSchema = page.faqs?.length
     ? {
         "@context": "https://schema.org",
@@ -43,13 +49,18 @@ export default function SeoLandingPage({ page, relatedTitle = "Services associes
             </div>
             <aside className="col-lg-4 mt_md--40 mt_sm--40">
               <div className="service service__style--1 bg-color-blackest radius">
-                <h2 className="title h4 mb--15">{relatedTitle}</h2>
+                <h2 className="title h4 mb--15">{relatedTitle || copy.related}</h2>
                 <ul className="list-style--1">
-                  <li><Link href="/seo-technique">SEO technique</Link></li>
-                  <li><Link href="/cto-as-a-service">CTO as a Service</Link></li>
-                  <li><Link href="/developpement-web">Developpement web</Link></li>
-                  <li><Link href="/performance-web">Performance web</Link></li>
-                  <li><Link href="/contact">Demander un audit</Link></li>
+                  {locale === "fr" ? <>
+                    <li><Link href="/seo-technique">SEO technique</Link></li>
+                    <li><Link href="/cto-as-a-service">CTO as a Service</Link></li>
+                    <li><Link href="/developpement-web">Développement web</Link></li>
+                    <li><Link href="/performance-web">Performance web</Link></li>
+                  </> : <>
+                    <li><Link href={`${getHomeHref(locale)}#services`}>{copy.services}</Link></li>
+                    <li><Link href={`${prefix}/portfolio`}>{copy.portfolio}</Link></li>
+                  </>}
+                  <li><Link href={`${prefix}/contact`}>{copy.audit}</Link></li>
                 </ul>
               </div>
             </aside>
@@ -114,21 +125,21 @@ export default function SeoLandingPage({ page, relatedTitle = "Services associes
 
           <section className="mt--80" aria-labelledby="seo-cases-title">
             <div className="section-title text-center mb--30">
-              <p className="theme-gradient b1 mb--10">Réalisations</p>
-              <h2 id="seo-cases-title" className="title h2">Des interventions visibles sur des projets réels</h2>
-              <p className="description b1">Une sélection de missions où stratégie, développement et SEO technique ont été réunis.</p>
+              <p className="theme-gradient b1 mb--10">{copy.casesEyebrow}</p>
+              <h2 id="seo-cases-title" className="title h2">{copy.casesTitle}</h2>
+              <p className="description b1">{copy.casesIntro}</p>
             </div>
             <div className="row row--20">
-              {seoCaseStudies.map((study) => (
+              {studies.map((study) => (
                 <article className="col-lg-4 col-12 mt--20" key={study.title}>
                   <div className="service service__style--1 bg-color-blackest radius h-100">
                     <p className="theme-gradient b2 mb--10">{study.sector}</p>
                     <h3 className="title h4 mb--15">{study.title}</h3>
-                    <p className="b2"><strong>Enjeu :</strong> {study.challenge}</p>
-                    <p className="b2"><strong>Intervention :</strong> {study.work}</p>
-                    <p className="b2"><strong>Résultat observé :</strong> {study.outcome}</p>
+                    <p className="b2"><strong>{copy.challenge} :</strong> {study.challenge}</p>
+                    <p className="b2"><strong>{copy.work} :</strong> {study.work}</p>
+                    <p className="b2"><strong>{copy.outcome} :</strong> {study.outcome}</p>
                     <a href={study.url} target="_blank" rel="noreferrer noopener" className="btn-default btn-small mt--10">
-                      Voir le site
+                      {copy.viewSite}
                     </a>
                   </div>
                 </article>
@@ -155,19 +166,17 @@ export default function SeoLandingPage({ page, relatedTitle = "Services associes
             </section>
           )}
 
-          <section className="service service__style--1 bg-color-blackest radius mt--80 text-center" aria-label="Prendre contact">
-            <h2 className="title h2 mb--15">Parlons de votre objectif</h2>
-            <p className="description b1 mb--25">Décrivez votre contexte, vos priorités et vos contraintes. Nous vous proposerons une première lecture claire des prochaines étapes.</p>
-            <Link href="/contact#contact-form" className="btn-default btn-medium">Demander un échange</Link>
+          <section className="service service__style--1 bg-color-blackest radius mt--80 text-center" aria-label={copy.contactLabel}>
+            <h2 className="title h2 mb--15">{copy.contactTitle}</h2>
+            <p className="description b1 mb--25">{copy.contactIntro}</p>
+            <Link href={`${prefix}/contact#contact-form`} className="btn-default btn-medium">{copy.contactButton}</Link>
           </section>
         </div>
       </main>
       {faqSchema && (
-        <Script id={`faq-${page.eyebrow}`} type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify(faqSchema)}
-        </Script>
+        <JsonLd id={`faq-${page.eyebrow}`} data={faqSchema} />
       )}
-      <Footer2 />
+      <Footer2 lang={locale} />
     </>
   );
 }

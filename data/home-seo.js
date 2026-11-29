@@ -1,0 +1,42 @@
+export const homeSeo = {
+  fr: {
+    path: "/",
+    title: "Agence SEO technique, Next.js & Astro",
+    description: "Agence SEO technique et développement web Next.js, React et Astro. O7 Digital améliore Core Web Vitals, indexation, architecture et positionnement Google.",
+    heading: "Création de sites web & SEO technique",
+    homeLabel: "Accueil",
+    services: ["SEO technique et performance web", "Développement web Next.js, React et Astro", "CMS headless et automatisation", "Conseil et direction technique externalisée"],
+  },
+  en: {
+    path: "/en/index-digital-agency",
+    title: "Technical SEO & Next.js, React and Astro Development",
+    description: "O7 Digital builds and optimizes Next.js, React and Astro websites: technical SEO, Core Web Vitals, web architecture, headless CMS and digital consulting.",
+    heading: "Web development & technical SEO",
+    homeLabel: "Home",
+    services: ["Technical SEO and web performance", "Next.js, React and Astro web development", "Headless CMS and automation", "Digital consulting and fractional CTO support"],
+  },
+  es: {
+    path: "/es/index-digital-agency",
+    title: "SEO técnico y desarrollo web Next.js, React y Astro",
+    description: "O7 Digital crea y optimiza sitios Next.js, React y Astro: SEO técnico, Core Web Vitals, arquitectura web, CMS headless y consultoría digital.",
+    heading: "Desarrollo web y SEO técnico",
+    homeLabel: "Inicio",
+    services: ["SEO técnico y rendimiento web", "Desarrollo web Next.js, React y Astro", "CMS headless y automatización", "Consultoría digital y dirección tecnológica externa"],
+  },
+  de: {
+    path: "/de/index-digital-agency",
+    title: "Technische SEO und Webentwicklung mit Next.js, React und Astro",
+    description: "O7 Digital entwickelt und optimiert Websites mit Next.js, React und Astro: technische SEO, Core Web Vitals, Webarchitektur, Headless CMS und Digitalberatung.",
+    heading: "Webentwicklung & technische SEO",
+    homeLabel: "Startseite",
+    services: ["Technische SEO und Web-Performance", "Webentwicklung mit Next.js, React und Astro", "Headless CMS und Automatisierung", "Digitalberatung und externe technische Leitung"],
+  },
+  it: {
+    path: "/it/index-digital-agency",
+    title: "SEO tecnica e sviluppo web Next.js, React e Astro",
+    description: "O7 Digital crea e ottimizza siti Next.js, React e Astro: SEO tecnica, Core Web Vitals, architettura web, CMS headless e consulenza digitale.",
+    heading: "Sviluppo web e SEO tecnica",
+    homeLabel: "Home",
+    services: ["SEO tecnica e performance web", "Sviluppo web Next.js, React e Astro", "CMS headless e automazione", "Consulenza digitale e direzione tecnica esterna"],
+  },
+};

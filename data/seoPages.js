@@ -270,6 +270,7 @@ export const marketPages = {
     ],
   },
   uk: {
+    locale: "en",
     title: "Fractional CTO and technical SEO consulting in the UK",
     metaTitle: "Technical SEO consulting UK",
     description:
@@ -284,6 +285,7 @@ export const marketPages = {
     ],
   },
   usa: {
+    locale: "en",
     title: "Fractional CTO and technical SEO consulting in the USA",
     metaTitle: "Technical SEO consulting USA",
     description:
@@ -298,34 +300,37 @@ export const marketPages = {
     ],
   },
   mexique: {
-    title: "Consultoria digital y SEO tecnico en Mexico",
+    locale: "es",
+    title: "Consultoría digital y SEO técnico en México",
     metaTitle: "SEO técnico México",
     description:
-      "CTO externo, SEO tecnico y desarrollo web para empresas en Mexico.",
-    eyebrow: "Mexico",
+      "CTO externo, SEO técnico y desarrollo web para empresas en México.",
+    eyebrow: "México",
     intro:
-      "O7 Digital acompana a empresas en Mexico con arquitectura web, rendimiento, SEO tecnico y direccion tecnologica externalizada.",
+      "O7 Digital acompaña a empresas en México con arquitectura web, rendimiento, SEO técnico y dirección tecnológica externalizada.",
     sections: [
-      "Acompanamiento para CDMX, Monterrey, Guadalajara, Queretaro y Puebla.",
-      "Auditoria tecnica, migraciones, rendimiento web y estructura SEO.",
+      "Acompañamiento para CDMX, Monterrey, Guadalajara, Querétaro y Puebla.",
+      "Auditoría técnica, migraciones, rendimiento web y estructura SEO.",
       "Soporte CTO para priorizar roadmap, proveedores y entregas.",
     ],
   },
   allemagne: {
+    locale: "de",
     title: "Technische SEO und CTO-Beratung in Deutschland",
     metaTitle: "Technische SEO Deutschland",
     description:
-      "Technische SEO, Web-Performance und CTO-as-a-Service fuer Unternehmen in Deutschland.",
+      "Technische SEO, Web-Performance und CTO-as-a-Service für Unternehmen in Deutschland.",
     eyebrow: "Deutschland",
     intro:
-      "O7 Digital unterstuetzt Unternehmen in Deutschland bei technischer SEO, moderner Webarchitektur und leistungsfaehigen digitalen Plattformen.",
+      "O7 Digital unterstützt Unternehmen in Deutschland bei technischer SEO, moderner Webarchitektur und leistungsfähigen digitalen Plattformen.",
     sections: [
-      "Beratung fuer Berlin, Muenchen, Frankfurt, Hamburg und Koeln.",
-      "Audits fuer Indexierung, Core Web Vitals, React, Next.js und CMS.",
-      "CTO-as-a-Service fuer Roadmap, Architektur und Liefersteuerung.",
+      "Beratung für Berlin, München, Frankfurt, Hamburg und Köln.",
+      "Audits für Indexierung, Core Web Vitals, React, Next.js und CMS.",
+      "CTO-as-a-Service für Roadmap, Architektur und Liefersteuerung.",
     ],
   },
   italie: {
+    locale: "it",
     title: "SEO tecnica e consulenza digitale in Italia",
     metaTitle: "SEO tecnica Italia",
     description:
