@@ -5,7 +5,7 @@ import Footer2 from "@/components/footers/Footer2";
 export const metadata = {
   title: "Mentions légales et politique de confidentialité",
   description:
-    "Informations legales, editeur, hebergement et politique de confidentialite du site O7 Digital Consulting.",
+    "Mentions légales, informations sur l’éditeur et l’hébergement, et politique de confidentialité d’O7 Digital Consulting.",
   alternates: {
     canonical: "https://www.o7digital.com/privacy-policy",
     languages: {
@@ -18,28 +18,274 @@ export const metadata = {
   },
 };
 
+function SectionTitle({ children }) {
+  return (
+    <h2 className="title w-600 mb--10" style={{ fontSize: "26px" }}>
+      {children}
+    </h2>
+  );
+}
+
+function SubTitle({ children }) {
+  return (
+    <h3 className="title w-600 mb--6" style={{ fontSize: "20px" }}>
+      {children}
+    </h3>
+  );
+}
+
+function Paragraph({ children }) {
+  return <p className="b1 mb--15">{children}</p>;
+}
+
+function BulletList({ items }) {
+  return (
+    <ul className="list-style--1">
+      {items.map((item) => (
+        <li className="b1" key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+}
+
 export default function Page() {
   return (
     <>
       <Header2 parentClass="rainbow-header header-default header-left-align header-transparent header-sticky" />
+      <div>
+        <div className="rainbow-gradient-circle" />
+        <div className="rainbow-gradient-circle theme-pink" />
+      </div>
       <div className="rainbow-section-gap">
         <div className="container">
           <div className="row">
-            <div className="col-lg-10 offset-lg-1">
-              <h1 className="title w-700 mb--20">Mentions legales et politique de confidentialite</h1>
-              <p className="b1"><strong>O7 Digital Consulting SASU</strong></p>
-              <p className="b1">SIREN : 899 748 560 · SIRET : 899 748 560 00013</p>
-              <p className="b1">Siege social : 10 rue de Penthievre, 75008 Paris, France</p>
-              <p className="b1">
-                Contact : <a href="mailto:info@o7digitalgroup.com">info@o7digitalgroup.com</a>
-              </p>
-              <h2 className="title h4 mt--30">Hebergement</h2>
-              <p className="b1">GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Etats-Unis.</p>
-              <h2 className="title h4 mt--30">Donnees personnelles</h2>
-              <p className="b1">
-                Les donnees transmises via les formulaires sont utilisees uniquement pour repondre aux demandes envoyees a O7 Digital Consulting. Vous pouvez demander l'acces, la rectification ou la suppression de vos donnees par email.
-              </p>
-            </div>
+            <article className="col-lg-10 mx-auto" style={{ maxWidth: "800px" }}>
+              <h1 className="title w-700 mb--20">
+                Mentions légales et politique de confidentialité
+              </h1>
+              <Paragraph>
+                <strong>O7 Digital Consulting</strong>
+              </Paragraph>
+              <Paragraph>Dernière mise à jour le 12 décembre 2026</Paragraph>
+
+              <div className="mt--30">
+                <SectionTitle>1. Mentions légales</SectionTitle>
+
+                <SubTitle>1.1. Éditeur du site</SubTitle>
+                <Paragraph>
+                  <strong>O7 Digital Consulting SASU</strong>
+                  <br />
+                  Entreprise immatriculée au RCS de Paris
+                  <br />
+                  <strong>SIREN : 899 748 560</strong>
+                  <br />
+                  <strong>SIRET : 899 748 560 00013</strong>
+                </Paragraph>
+                <Paragraph>
+                  <strong>Adresse du siège social :</strong>
+                  <br />
+                  10 rue de Penthièvre
+                  <br />
+                  75008 Paris – France
+                </Paragraph>
+                <Paragraph>
+                  <strong>Email :</strong>{" "}
+                  <a href="mailto:info@o7digitalgroup.com">
+                    info@o7digitalgroup.com
+                  </a>
+                  <br />
+                  <strong>Site :</strong>{" "}
+                  <a href="https://www.o7digital.com">
+                    www.o7digital.com
+                  </a>
+                  <br />
+                  Directeur de la publication : <strong>Olivier Steineur</strong>
+                </Paragraph>
+
+                <SubTitle>1.2. Hébergement</SubTitle>
+                <Paragraph>
+                  <strong>Vercel Inc.</strong>
+                  <br />
+                  440 N Barranca Avenue #4133
+                  <br />
+                  Covina, CA 91723
+                  <br />
+                  États-Unis
+                </Paragraph>
+                <Paragraph>
+                  Site : <a href="https://vercel.com">vercel.com</a>
+                </Paragraph>
+
+                <SubTitle>1.3. Développement</SubTitle>
+                <Paragraph>
+                  Développé par :
+                  <br />
+                  <strong>O7 Digital Consulting</strong>
+                  <br />
+                  10 rue de Penthièvre
+                  <br />
+                  75008 Paris – France
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>2. Conditions d’utilisation</SectionTitle>
+                <Paragraph>
+                  Le site <strong>www.o7digital.com</strong> est mis à
+                  disposition en l’état. Le visiteur reconnaît disposer des
+                  compétences techniques nécessaires pour l’utiliser et s’engage
+                  à l’utiliser conformément à la législation en vigueur. O7
+                  Digital Consulting ne garantit pas l’absence totale d’erreurs
+                  et décline toute responsabilité en cas d’indisponibilité ou de
+                  dysfonctionnement.
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>3. Propriété intellectuelle</SectionTitle>
+                <Paragraph>
+                  L’intégralité du contenu du site (textes, images, logo, code,
+                  éléments graphiques) est protégée par le Code de la propriété
+                  intellectuelle. Toute reproduction, représentation ou
+                  exploitation, totale ou partielle, sans autorisation écrite
+                  préalable, est strictement interdite.
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>4. Liens hypertextes</SectionTitle>
+                <Paragraph>
+                  Le site peut contenir des liens pointant vers des ressources
+                  externes. O7 Digital Consulting n&apos;exerce aucun contrôle
+                  sur ces sites tiers et décline toute responsabilité quant à
+                  leur disponibilité, leur contenu ou leur sécurité. La création
+                  de liens vers ce site nécessite une autorisation écrite
+                  préalable de l’éditeur.
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>5. Cookies</SectionTitle>
+                <Paragraph>
+                  Le site peut utiliser des cookies techniques ou statistiques.
+                  L’utilisateur peut refuser les cookies via les paramètres de
+                  son navigateur. Le refus peut altérer certaines
+                  fonctionnalités.
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>6. Données personnelles – Politique RGPD</SectionTitle>
+
+                <SubTitle>6.1. Données collectées</SubTitle>
+                <BulletList
+                  items={[
+                    "Nom, prénom",
+                    "Adresse email",
+                    "Téléphone",
+                    "Nom de l’entreprise",
+                    "Informations transmises via le formulaire de contact",
+                    "Adresse IP",
+                    "Données de navigation (statistiques anonymisées : pages vues, type de navigateur, durée)",
+                    "Aucune donnée sensible n’est collectée",
+                  ]}
+                />
+
+                <SubTitle>6.2. Base légale du traitement</SubTitle>
+                <BulletList
+                  items={[
+                    "le consentement (formulaire de contact)",
+                    "l’intérêt légitime (analyse du trafic)",
+                    "l’obligation légale (données comptables)",
+                  ]}
+                />
+
+                <SubTitle>6.3. Finalités du traitement</SubTitle>
+                <BulletList
+                  items={[
+                    "répondre aux demandes envoyées via le formulaire",
+                    "établir une relation commerciale ou informative",
+                    "analyser la fréquentation du site",
+                    "assurer le bon fonctionnement technique",
+                    "respecter les obligations légales de conservation",
+                    "les données ne sont jamais revendues",
+                  ]}
+                />
+
+                <SubTitle>6.4. Destinataires des données</SubTitle>
+                <BulletList
+                  items={[
+                    "O7 Digital Consulting",
+                    "Les prestataires techniques nécessaires (hébergement Vercel, mesure d’audience)",
+                    "Aucun transfert non autorisé",
+                  ]}
+                />
+
+                <SubTitle>6.5. Durée de conservation</SubTitle>
+                <BulletList
+                  items={[
+                    "Formulaire de contact : 12 mois",
+                    "Prospects / clients : 3 ans",
+                    "Données comptables : 10 ans",
+                    "Cookies : selon les règles du navigateur (13 mois recommandé)",
+                  ]}
+                />
+
+                <SubTitle>6.6. Sécurité</SubTitle>
+                <BulletList
+                  items={[
+                    "HTTPS",
+                    "Hébergement sécurisé",
+                    "Restrictions d’accès",
+                    "Surveillance et mises à jour techniques",
+                  ]}
+                />
+
+                <SubTitle>6.7. Droits des utilisateurs</SubTitle>
+                <BulletList
+                  items={[
+                    "Accès",
+                    "Rectification",
+                    "Suppression",
+                    "Opposition",
+                    "Portabilité",
+                    "Limitation du traitement",
+                  ]}
+                />
+                <Paragraph>
+                  Pour exercer vos droits, écrivez à{" "}
+                  <a href="mailto:info@o7digitalgroup.com">info@o7digitalgroup.com</a>.
+                  Une réponse vous sera apportée sous 30 jours.
+                </Paragraph>
+
+                <SubTitle>6.8. Transferts hors UE</SubTitle>
+                <Paragraph>
+                  Vercel, l’hébergeur du site, est établi aux États-Unis. Les
+                  garanties relatives aux transferts internationaux sont
+                  décrites dans la{" "}
+                  <a href="https://vercel.com/legal/privacy-notice">
+                    politique de confidentialité de Vercel
+                  </a>.
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>7. Modification de la politique</SectionTitle>
+                <Paragraph>
+                  O7 Digital Consulting peut modifier ces mentions à tout
+                  moment. La version applicable est celle en ligne au moment de
+                  la consultation.
+                </Paragraph>
+              </div>
+
+              <div className="mt--30">
+                <SectionTitle>8. Droit applicable</SectionTitle>
+                <Paragraph>
+                  Le présent site est soumis au droit français. En cas de litige,
+                  compétence exclusive des tribunaux de <strong>Paris</strong>.
+                </Paragraph>
+              </div>
+            </article>
           </div>
         </div>
       </div>
