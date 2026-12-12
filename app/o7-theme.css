@@ -649,6 +649,24 @@ body.active-light-mode .o7-home-services .home-service-card {
   font-size: 14px;
 }
 
+.o7-footer-keywords {
+  max-width: 1280px;
+  margin-top: clamp(22px, 2.8vw, 42px);
+  text-align: center;
+}
+
+.o7-footer-keywords p {
+  margin: 0;
+  color: #a3aaa7;
+  font-size: clamp(11px, .83vw, 12px);
+  line-height: 1.8;
+  text-wrap: balance;
+}
+
+.o7-footer-keywords p + p {
+  margin-top: 4px;
+}
+
 @media (max-width: 1150px) {
   :root { --o7-inset: 4.6vw; }
 

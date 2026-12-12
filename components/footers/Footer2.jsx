@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { socialLinks } from "@/data/footerLinks";
+import { footerSeoKeywords } from "@/data/seoKeywords";
 import { getHomeHref } from "@/utlis/locale";
 import O7Brand from "@/components/o7/common/O7Brand";
 
@@ -28,6 +29,7 @@ const footerLabels = {
 
 export default function Footer2({ lang = "fr" }) {
   const labels = footerLabels[lang] || footerLabels.fr;
+  const keywordRows = footerSeoKeywords[lang];
   const prefix = lang === "fr" ? "" : `/${lang}`;
 
   return (
@@ -45,6 +47,13 @@ export default function Footer2({ lang = "fr" }) {
           </nav>
         </div>
       </div>
+      {keywordRows && (
+        <div className="o7-shell o7-footer-keywords">
+          {keywordRows.map((keywords) => (
+            <p key={keywords[0]}>{keywords.join(" · ")}</p>
+          ))}
+        </div>
+      )}
     </footer>
   );
 }
