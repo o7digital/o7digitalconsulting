@@ -42,7 +42,7 @@ export default function HomeStructuredData({ locale = "fr" }) {
           "@type": "WebPage",
           "@id": `${url}#webpage`,
           url,
-          name: `${seo.title} | O7 Digital Consulting`,
+          name: seo.title,
           description: seo.description,
           inLanguage: locale,
           isPartOf: { "@id": websiteId },

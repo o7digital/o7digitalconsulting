@@ -15,7 +15,7 @@ import {
 } from "@/data/o7.es";
 
 export const metadata = {
-  title: homeSeo.es.title,
+  title: { absolute: homeSeo.es.title },
   description: homeSeo.es.description,
   alternates: {
     canonical: 'https://www.o7digital.com/es/index-digital-agency',

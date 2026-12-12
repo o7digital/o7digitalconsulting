@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import O7Brand from "@/components/o7/common/O7Brand";
+import { officialSiteLabels } from "@/data/home-seo";
 import { menuItems } from "@/data/menu";
 import { menuItemsEn } from "@/data/menu-en";
 import { menuItemsEs } from "@/data/menu-es";
@@ -50,7 +51,10 @@ export default function Header2() {
   return (
     <header className="o7-site-header">
       <div className="o7-shell o7-header-bar">
-        <O7Brand href={home} />
+        <div className="o7-header-brand">
+          <O7Brand href={home} />
+          <span className="o7-official-site">{officialSiteLabels[locale]}</span>
+        </div>
         <nav className="o7-desktop-nav" aria-label={menu.navigation}>
           {navigationLinks}
         </nav>

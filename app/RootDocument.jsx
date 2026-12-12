@@ -20,7 +20,7 @@ const manrope = Manrope({
 export const metadata = {
   metadataBase: new URL('https://www.o7digital.com'),
   title: {
-    default: `${homeSeo.fr.title} | O7 Digital Consulting`,
+    default: homeSeo.fr.title,
     template: '%s | O7 Digital Consulting'
   },
   description: homeSeo.fr.description,

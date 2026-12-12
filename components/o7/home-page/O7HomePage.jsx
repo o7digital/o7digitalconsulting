@@ -11,7 +11,7 @@ import HomeServices from "@/components/o7/home/HomeServices";
 import LocalCoverage from "@/components/o7/home/LocalCoverage";
 
 export const metadata = {
-  title: homeSeo.fr.title,
+  title: { absolute: homeSeo.fr.title },
   description: homeSeo.fr.description,
   alternates: {
     canonical: 'https://www.o7digital.com/',
