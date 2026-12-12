@@ -694,6 +694,10 @@ body.active-light-mode .o7-home-services .home-service-card {
 @media (max-width: 800px) {
   :root { --o7-inset: 6vw; }
 
+  .o7-site-footer:has(.o7-footer-keywords) {
+    padding-bottom: 88px;
+  }
+
   .o7-header-bar { min-height: 70px; gap: 12px; }
   .o7-header-actions { gap: 13px; }
   .o7-site-header a.o7-button { min-height: 38px; padding-inline: 14px; font-size: 14px; }
