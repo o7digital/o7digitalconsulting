@@ -54,24 +54,28 @@ const translations = {
   },
   en: {
     title: ["Web development", "& ", "technical SEO"],
+    subtitle: "O7 Digital builds and optimizes Next.js, React and Astro websites: technical SEO, Core Web Vitals, web architecture, headless CMS and digital consulting.",
     sections: ["Web development", "Web performance", "Next.js & Astro", "Headless CMS", "Consulting"],
     carousel: "Highlights", previous: "Previous photo", next: "Next photo",
     pause: "Pause slideshow", play: "Resume slideshow", manual: "Manual slideshow",
   },
   es: {
     title: ["Desarrollo web", "y ", "SEO técnico"],
+    subtitle: "O7 Digital crea y optimiza sitios Next.js, React y Astro: SEO técnico, Core Web Vitals, arquitectura web, CMS headless y consultoría digital.",
     sections: ["Desarrollo web", "Rendimiento web", "Next.js y Astro", "CMS headless", "Consultoría"],
     carousel: "Destacados", previous: "Foto anterior", next: "Foto siguiente",
     pause: "Pausar presentación", play: "Reanudar presentación", manual: "Presentación manual",
   },
   de: {
     title: ["Webentwicklung", "& ", "technische SEO"],
+    subtitle: "O7 Digital entwickelt und optimiert Websites mit Next.js, React und Astro: technische SEO, Core Web Vitals, Webarchitektur, Headless CMS und Digitalberatung.",
     sections: ["Webentwicklung", "Web-Performance", "Next.js & Astro", "Headless CMS", "Beratung"],
     carousel: "Im Fokus", previous: "Vorheriges Foto", next: "Nächstes Foto",
     pause: "Diashow pausieren", play: "Diashow fortsetzen", manual: "Manuelle Diashow",
   },
   it: {
     title: ["Sviluppo web", "e ", "SEO tecnica"],
+    subtitle: "O7 Digital crea e ottimizza siti Next.js, React e Astro: SEO tecnica, Core Web Vitals, architettura web, CMS headless e consulenza digitale.",
     sections: ["Sviluppo web", "Prestazioni web", "Next.js e Astro", "CMS headless", "Consulenza"],
     carousel: "In evidenza", previous: "Foto precedente", next: "Foto successiva",
     pause: "Mettere in pausa", play: "Riprendere la presentazione", manual: "Presentazione manuale",
@@ -155,7 +159,7 @@ export default function Hero({ locale = "fr", ctaLabel, ctaHref }) {
 
   const content = locale === "fr" ? frenchSlides[index] : {
     title: index === 0 ? labels.title : [null, "", homeSeo[locale].services[index - 1]],
-    subtitle: homeSeo[locale].description,
+    subtitle: labels.subtitle,
     ctaLabel,
     ctaHref,
   };
