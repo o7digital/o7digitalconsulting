@@ -3,16 +3,17 @@ import "../public/assets/css/plugins/feature.css";
 import "../public/assets/scss/main.scss";
 import "../public/assets/css/fonts-optimized.css";
 import "./custom-styles.css";
-import { Inter } from "next/font/google";
+import "./o7-theme.css";
+import { Manrope } from "next/font/google";
 import Script from "next/script";
 import ClientLayout from "./ClientLayout";
 import { homeSeo } from "@/data/home-seo";
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ["latin"],
   display: "swap",
   preload: true,
-  variable: "--font-inter",
+  variable: "--font-manrope",
   fallback: ["Arial", "sans-serif"],
 });
 
@@ -85,7 +86,7 @@ export const viewport = {
 
 export default function RootDocument({ children, language }) {
   return (
-    <html lang={language} className={inter.variable}>
+    <html lang={language} className={manrope.variable}>
       <head>
         {/* Preconnect pour accélérer le chargement */}
         <link rel="preconnect" href="https://consent.cookiebot.com" />

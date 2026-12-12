@@ -6,6 +6,7 @@ import Header2 from "@/components/headers/Header2";
 import Hero from "@/components/homes/index-international-consulting/Hero";
 import CtaSection from "@/components/o7/common/CtaSection";
 import HomeIntro from "@/components/o7/home/HomeIntro";
+import HomeMarkets from "@/components/o7/home/HomeMarkets";
 import HomeServices from "@/components/o7/home/HomeServices";
 import {
   o7HomeIntro as o7HomeIntroEn,
@@ -46,21 +47,14 @@ export const metadata = {
 export default function HomeEn() {
   return (
     <>
-      <Header2
-        btnClass="btn-default btn-small "
-        parentClass="rainbow-header header-default header-left-align header-transparent header-sticky"
-      />
-      <div>
-        <div className="rainbow-gradient-circle" />
-        <div className="rainbow-gradient-circle theme-pink" />
-      </div>
+      <Header2 />
       <HomeStructuredData locale="en" />
       <Hero
-        title={homeSeo.en.heading}
-        description={homeSeo.en.description}
-        ctaLabel="Talk to an expert →"
+        locale="en"
+        ctaLabel="Talk to an expert"
         ctaHref="/en/contact"
       />
+      <HomeMarkets locale="en" />
       <HomeIntro
         data={o7HomeIntroEn}
         approachTitle="Our approach"

@@ -4,10 +4,10 @@ import PortfolioPreviewGrid from "./PortfolioPreviewGrid";
 
 export default function PortfolioSection({ copy, projects }) {
   return (
-    <section className="rainbow-portfolio-area rainbow-section-gap">
+    <section className="rainbow-portfolio-area rainbow-section-gap o7-portfolio-section">
       <div className="container">
         <div className="row">
-          <div className="col-lg-10 offset-lg-1">
+          <div className="col-lg-10">
             <SectionHeader
               eyebrow={copy.eyebrow}
               title={copy.title}

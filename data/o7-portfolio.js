@@ -28,13 +28,6 @@ export const o7PortfolioProjects = [
     previewImage: "/assets/images/portfolio/lc-inmobiliaria.webp",
   },
   {
-    id: "eon-nova-studios",
-    title: "EON NOVA Studios",
-    url: "https://www.eonovastudios.com/",
-    category: "studio",
-    previewImage: "/assets/images/portfolio/eon-nova-studios.webp",
-  },
-  {
     id: "business-suites-sg",
     title: "Business Suites SG",
     url: "https://www.businesssuitessg.com/",

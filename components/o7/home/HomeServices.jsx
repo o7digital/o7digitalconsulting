@@ -11,7 +11,7 @@ export default function HomeServices({
   description = "Stratégie, développement, IA, SEO, infogérance, design graphique, motion design et 3D pour couvrir vos besoins digitaux.",
 }) {
   return (
-    <div id="services" className="rainbow-service-area rainbow-section-gap">
+    <section id="services" className="rainbow-service-area o7-home-services">
       <div className="container">
         <div className="row">
           <div className="col-lg-12">
@@ -86,6 +86,6 @@ export default function HomeServices({
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

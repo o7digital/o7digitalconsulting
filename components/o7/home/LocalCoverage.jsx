@@ -5,7 +5,7 @@ export default function LocalCoverage({ data = o7LocalCoverage }) {
   if (!data) return null;
 
   return (
-    <div className="rainbow-section-gap">
+    <div className="o7-home-coverage">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-lg-10">
